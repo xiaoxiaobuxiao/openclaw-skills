@@ -1,0 +1,17 @@
+# Ignore everything
+*
+
+# But not these files
+!skills/
+!scripts/
+!*.md
+!*.json
+!*.js
+!*.sh
+!tesseract-data/
+
+# Ignore node_modules and large files
+node_modules/
+*.jpg
+*.png
+*.docx
